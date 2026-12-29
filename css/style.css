@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eaf2f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background: white;
+    width: 90%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.logo {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    font-size: 25px;
+}
+
+.logo p {
+    margin-top: 5px;
+}
+
+h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #087e8b;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #05636d;
+}
+
+.register {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #888;
+    font-size: 12px;
+}
+
+/* DASHBOARD DESIGN */
+
+.dashboard-body {
+    display: flex;
+    align-items: stretch;
+    background: #f0f4f8;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #087e8b;
+    color: white;
+    padding: 25px 15px;
+    min-height: 100vh;
+}
+
+.sidebar h2 {
+    color: white;
+    font-size: 21px;
+}
+
+.sidebar p {
+    text-align: center;
+    margin: 10px 0 25px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #05636d;
+}
+
+.sidebar .logout {
+    background: #c0392b;
+    margin-top: 35px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.topbar h2 {
+    color: #087e8b;
+}
+
+.welcome {
+    background: #087e8b;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    line-height: 1.8;
+}
+
+.main-content > h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.service-card h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.service-card a {
+    display: inline-block;
+    background: #087e8b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+}
+
+.footer-dashboard {
+    text-align: center;
+    color: #888;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    .dashboard-body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+}
+
+/* ROAD REPORT PAGE */
+
+.road-container {
+    max-width: 550px;
+    width: 92%;
+    margin: 30px auto;
+}
+
+.road-container h1 {
+    text-align: center;
+    color: #087e8b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.road-container select,
+.road-container textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+    font-size: 15px;
+}
+
+.road-container textarea {
+    resize: vertical;
+}
+
+.photo-help {
+    color: #777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.report-message {
+    background: #e1f5ec;
+    color: #176b42;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+}
